@@ -1,34 +1,35 @@
-# Awesome Flask [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Flask
 
-[![DOI](https://zenodo.org/badge/1115455162.svg)](https://doi.org/10.5281/zenodo.19673347) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1115455162.svg)](https://doi.org/10.5281/zenodo.19673347)
+
+## Table of Contents
+
+- [Official Resources](#official-resources)
+- [Starter Kits & Boilerplates](#starter-kits-boilerplates)
+- [Authentication & Authorization](#authentication-authorization)
+- [APIs & Serialization](#apis-serialization)
+- [Database, ORM & Migrations](#database-orm-migrations)
+- [Background Jobs & Task Queues](#background-jobs-task-queues)
+- [Forms, Validation & Templates](#forms-validation-templates)
+- [Security](#security)
+- [Testing & Quality Assurance](#testing-quality-assurance)
+- [Deployment & DevOps](#deployment-devops)
+- [Monitoring & Error Tracking](#monitoring-error-tracking)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of extensions, tools, frameworks, boilerplates, and learning resources for building web applications and APIs with **Flask**, the lightweight Python web framework.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official Resources](#official-resources)
-- [Starter Kits & Boilerplates](#starter-kits--boilerplates)
-- [Authentication & Authorization](#authentication--authorization)
-- [APIs & Serialization](#apis--serialization)
-- [Database, ORM & Migrations](#database-orm--migrations)
-- [Background Jobs & Task Queues](#background-jobs--task-queues)
-- [Forms, Validation & Templates](#forms-validation--templates)
-- [Security](#security)
-- [Testing & Quality Assurance](#testing--quality-assurance)
-- [Deployment & DevOps](#deployment--devops)
-- [Monitoring & Error Tracking](#monitoring--error-tracking)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Official Resources
 
@@ -121,16 +122,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Flask Mega-Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) – Comprehensive tutorial series by Miguel Grinberg.
 - [Flask Web Development Book](https://www.oreilly.com/library/view/flask-web-development/9781491991725/) – Definitive guide to building Flask apps.
 - [Real Python Flask Tutorials](https://realpython.com/tutorials/flask/) – Practical Flask tutorials and examples.
 
 ### Guides
+
 - [Flask Application Patterns](https://flask.palletsprojects.com/en/latest/patterns/) – Recommended architectural patterns for Flask apps.
 - [Designing Flask APIs](https://flask.palletsprojects.com/) – Best practices for building maintainable APIs.
 - [Python Web Security Guide](https://realpython.com/python-web-security/) – Security guidance relevant to Flask applications.
 
 ### Courses
+
 - *Build REST APIs with Flask* – API-focused Flask development course.
 - *Flask for SaaS Applications* – Course covering authentication, billing, and scaling Flask apps.
 - *Full-Stack Python with Flask* – End-to-end Flask web development training.
